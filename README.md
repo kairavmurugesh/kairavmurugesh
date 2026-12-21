@@ -1,86 +1,66 @@
-# Kairav Murugesh
+# Hi, I'm Kairav G.M.
 
-Computer Science Engineering student building intelligent software products through artificial intelligence, computer vision, and modern software engineering.
+**Every great idea begins with a simple why.**
 
-I enjoy transforming ideas into practical software solutions that combine real-time perception, natural human–computer interaction, and thoughtful product design. My work spans computer vision, interactive web applications, AI-powered systems, and user-centric software with a focus on solving real-world problems through engineering.
+I'm a Computer Science Engineering undergraduate at Woxsen University, exploring the intersection of computer vision, Human-Computer Interaction and software engineering.
 
----
+I don't want to build technology just because it's possible. I want to create products that solve real problems and make everyday experiences simpler, smarter and more useful.
 
-## Featured Projects
+[Portfolio](https://kairav-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/kairav-murugesh-017403366/)
 
-### Vision Driving
-An interactive browser-based driving simulator powered by real-time hand tracking and gesture recognition, demonstrating natural vehicle control through computer vision.
+## What I've Built
 
-### AirRead
-A touch-free document navigation system that enables intuitive interaction using real-time hand tracking, MediaPipe, and computer vision.
+### [Engineering Portfolio](https://kairav-portfolio.vercel.app)
+A collection of my engineering projects, experiments and the questions behind them.
 
-### Vision Arcade
-A browser-based platform featuring gesture-controlled interactive games designed to explore natural human–computer interaction through vision-based interfaces.
+### [Vision Driving](https://github.com/kairavmurugesh/vision-driving)
+**What if your hands were the controller?**
 
----
+A real-time 3D driving simulator controlled through hand tracking and natural gestures.
 
-## Current Focus
+### [AirRead](https://github.com/kairavmurugesh/airread)
+**Touchless is the new effortless.**
 
-Currently developing **KAI (Know And Improve)** — an intelligent health and wellness platform that transforms wearable sensor data into personalized insights for recovery, sleep, stress, readiness, and long-term performance.
+A computer vision interface that enables hands-free document navigation.
 
----
+### [Vision Arcade](https://github.com/kairavmurugesh/vision-arcade)
+**Play outside the buttons.**
+
+A collection of browser games controlled through computer vision and hand movements.
+
+### KAI — Kinetic Audio Interface
+Exploring hands-free audio interaction through head motion and wearable technology.
+
+### KAI — Know And Improve
+An iOS health analytics prototype that transforms wearable sensor data into meaningful insights.
+
+### [Triax](https://github.com/kairavmurugesh/Triax)
+An AI-assisted chest X-ray triage prototype developed collaboratively during WoxHack.
 
 ## Technical Interests
 
+- Computer Vision
+- Human-Computer Interaction
 - Artificial Intelligence
-- Computer Vision
-- Human–Computer Interaction
-- Software Engineering
+- Wearable Interfaces
 - Product Engineering
-- Modern Web Technologies
-- User Experience Engineering
-- Intelligent Health Technologies
+
+## Technologies I Work With
+
+| Area | Technologies |
+| --- | --- |
+| Computer Vision & AI | Python, OpenCV, MediaPipe, PyTorch |
+| Web Engineering | React, Vite, Three.js, JavaScript, TypeScript |
+| Native iOS | Swift, SwiftUI, Core Motion, HealthKit |
+| Backend | FastAPI, Flask, SQLite |
+| Development | Git, GitHub |
+
+## Beyond Engineering
+
+I'm a competitive tennis player who enjoys the process of learning, experimenting and continuously improving.
+
+Currently exploring opportunities to work at the intersection of computer vision, AI and natural human interaction.
 
 ---
 
-## Technical Skills
-
-**Languages**
-- Python
-- JavaScript
-- Swift
-- HTML
-- CSS
-
-**Frameworks & Technologies**
-- React
-- Vite
-- SwiftUI
-- MediaPipe
-- OpenCV
-- HealthKit
-- Git & GitHub
-
-**Areas of Development**
-- Computer Vision
-- Gesture Recognition
-- Interactive Web Applications
-- Mobile Application Development
-- AI-Driven Software Systems
-
----
-
-## Education
-
-**Bachelor of Technology (B.Tech.)**
-Computer Science and Engineering
-
-Woxsen University
-
----
-
-## Philosophy
-
-I believe great software is created by combining strong engineering fundamentals with intuitive user experiences. My goal is to build products that are technically robust, thoughtfully designed, and capable of making technology feel more natural and accessible.
-
----
-
-## Connect
-
-- **LinkedIn:** [linkedin.com/in/kairav-murugesh-017403366](https://www.linkedin.com/in/kairav-murugesh-017403366/)
-- **GitHub:** [github.com/kairavmurugesh](https://github.com/kairavmurugesh)
+**Curiosity first. Engineering follows.**
